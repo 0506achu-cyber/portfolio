@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Morgan — Product Designer & Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+  ============================================================ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-text">AM</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CURSOR
+  ============================================================ -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Home">AM</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-nav" aria-label="Hire Me">Hire Me</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="nav-mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="hero" class="hero" aria-label="Introduction">
+
+    <!-- Background grid & blobs -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-blob hero-blob--1"></div>
+      <div class="hero-blob hero-blob--2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up" style="--delay:.1s">
+        <span class="badge-dot"></span>Available for work
+      </div>
+
+      <h1 class="hero-headline reveal-up" style="--delay:.25s">
+        Crafting digital<br />
+        <em>experiences</em> that<br />
+        <span class="hero-highlight">inspire.</span>
+      </h1>
+
+      <p class="hero-sub reveal-up" style="--delay:.4s">
+        I'm <strong>Alex Morgan</strong> — a product designer &amp; full-stack developer
+        building elegant, high-performance interfaces for startups and enterprises.
+      </p>
+
+      <div class="hero-actions reveal-up" style="--delay:.55s">
+        <a href="#projects" class="btn btn-primary">
+          View Projects
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+
+      <div class="hero-stats reveal-up" style="--delay:.7s">
+        <div class="stat">
+          <span class="stat-num" data-count="42">0</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="7">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="98">0</span>
+          <span class="stat-label">Client Satisfaction %</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating tech logos -->
+    <div class="hero-float" aria-hidden="true">
+      <div class="float-card float-card--1">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        React
+      </div>
+      <div class="float-card float-card--2">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg>
+        Design
+      </div>
+      <div class="float-card float-card--3">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        TypeScript
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+      <span class="scroll-line" aria-hidden="true"></span>
+      <span class="scroll-label">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" class="about section" aria-label="About me">
+    <div class="container">
+
+      <div class="about-grid">
+        <!-- Image column -->
+        <div class="about-image-wrap reveal-left">
+          <div class="about-image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
+              alt="Alex Morgan — portrait photo"
+              class="about-image"
+              loading="lazy"
+            />
+            <div class="about-image-accent" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-availability">
+            <span class="avail-dot"></span>
+            Open to opportunities
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text reveal-right">
+          <div class="section-label">Who I Am</div>
+          <h2 class="section-heading">Turning ideas into <em>remarkable</em> products</h2>
+
+          <p>
+            With over 7 years at the intersection of design and engineering, I've shipped
+            products used by millions — from early-stage startup MVPs to enterprise-grade
+            platforms. I believe the best interfaces feel effortless to the user and
+            purposeful to the business.
+          </p>
+          <p>
+            My background spans UX strategy, design systems, and full-stack development
+            (React, Node.js, TypeScript). I've collaborated with distributed teams across
+            three continents and helped raise $40M+ through compelling digital products.
+          </p>
+
+          <div class="about-tags">
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">React & Next.js</span>
+            <span class="tag">Design Systems</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Product Strategy</span>
+            <span class="tag">Motion Design</span>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" style="margin-top:2rem">
+            Let's Talk
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section id="skills" class="skills section section--alt" aria-label="Skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">What I Do</div>
+        <h2 class="section-heading">Skills &amp; <em>Expertise</em></h2>
+        <p class="section-desc">A blend of visual craft and technical precision across the full product lifecycle.</p>
+      </div>
+
+      <!-- Skill cards -->
+      <div class="skills-cards">
+        <div class="skill-card reveal-up" style="--delay:.05s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>Figma-first design with pixel-perfect attention, user research, wireframing, and interactive prototyping.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          <span class="skill-pct">92%</span>
+        </div>
+
+        <div class="skill-card reveal-up" style="--delay:.15s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Front-End Dev</h3>
+          <p>React, Next.js, TypeScript, Tailwind, and modern CSS — building fast, accessible, production-ready UIs.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-card reveal-up" style="--delay:.25s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Back-End / APIs</h3>
+          <p>Node.js, Express, PostgreSQL, REST & GraphQL. Serverless functions and cloud infrastructure on AWS/GCP.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+
+        <div class="skill-card reveal-up" style="--delay:.35s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+          </div>
+          <h3>Design Systems</h3>
+          <p>Scalable component libraries, token-based theming, documentation, and cross-team design governance.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <div class="skill-card reveal-up" style="--delay:.45s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10m-6 10V4M6 20v-6"/></svg>
+          </div>
+          <h3>Product Strategy</h3>
+          <p>OKR frameworks, roadmapping, A/B testing, analytics integration, and data-driven decision making.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <div class="skill-card reveal-up" style="--delay:.55s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Motion & Animation</h3>
+          <p>GSAP, Framer Motion, CSS animations. Bringing interfaces to life without sacrificing performance.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-pct">82%</span>
+        </div>
+      </div>
+
+      <!-- Tech stack pills -->
+      <div class="tech-stack reveal-up" style="--delay:.3s" aria-label="Technologies I use">
+        <span class="tech-pill">React</span>
+        <span class="tech-pill">Next.js</span>
+        <span class="tech-pill">TypeScript</span>
+        <span class="tech-pill">Node.js</span>
+        <span class="tech-pill">Figma</span>
+        <span class="tech-pill">PostgreSQL</span>
+        <span class="tech-pill">GraphQL</span>
+        <span class="tech-pill">AWS</span>
+        <span class="tech-pill">Docker</span>
+        <span class="tech-pill">Tailwind CSS</span>
+        <span class="tech-pill">GSAP</span>
+        <span class="tech-pill">Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section id="projects" class="projects section" aria-label="Projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-heading">Projects that <em>matter</em></h2>
+        <p class="section-desc">A curated selection of work across SaaS, fintech, and consumer apps.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 — Featured -->
+        <article class="project-card project-card--featured reveal-up" style="--delay:.1s" aria-label="Finova project">
+          <div class="project-image-wrap">
+            <div class="project-image" style="background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #60a5fa 100%);" aria-hidden="true">
+              <div class="project-image-decor">
+                <div class="decor-circle c1"></div>
+                <div class="decor-circle c2"></div>
+                <div class="decor-circle c3"></div>
+              </div>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <a href="#" class="project-live-btn" tabindex="-1" aria-hidden="true">↗ Live Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-year">2024</span>
+              <span class="project-category">Fintech · SaaS</span>
+            </div>
+            <h3 class="project-title">Finova — Banking Dashboard</h3>
+            <p class="project-desc">A real-time financial analytics platform with AI-powered insights, serving 200K+ active users. Designed the full design system and led front-end architecture.</p>
+            <div class="project-stack">
+              <span>React</span><span>TypeScript</span><span>D3.js</span><span>Node.js</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-arrow">View Case Study →</a>
+              <a href="#" class="link-arrow link-arrow--dim">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal-up" style="--delay:.2s" aria-label="Nomos project">
+          <div class="project-image-wrap">
+            <div class="project-image" style="background: linear-gradient(135deg, #064e3b 0%, #059669 60%, #34d399 100%);" aria-hidden="true">
+              <div class="project-image-decor">
+                <div class="decor-circle c1"></div>
+                <div class="decor-circle c2"></div>
+              </div>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <a href="#" class="project-live-btn" tabindex="-1" aria-hidden="true">↗ Live Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-year">2023</span>
+              <span class="project-category">Productivity</span>
+            </div>
+            <h3 class="project-title">Nomos — Task Intelligence</h3>
+            <p class="project-desc">AI-driven project management tool that reduces meeting overhead by 40%. Built the complete UI and integrated GPT-4 for smart task prioritization.</p>
+            <div class="project-stack">
+              <span>Next.js</span><span>OpenAI</span><span>Prisma</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-arrow">View Case Study →</a>
+              <a href="#" class="link-arrow link-arrow--dim">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal-up" style="--delay:.3s" aria-label="Luminary project">
+          <div class="project-image-wrap">
+            <div class="project-image" style="background: linear-gradient(135deg, #581c87 0%, #9333ea 60%, #c084fc 100%);" aria-hidden="true">
+              <div class="project-image-decor">
+                <div class="decor-circle c1"></div>
+                <div class="decor-circle c2"></div>
+              </div>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <a href="#" class="project-live-btn" tabindex="-1" aria-hidden="true">↗ Live Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-year">2023</span>
+              <span class="project-category">E-commerce</span>
+            </div>
+            <h3 class="project-title">Luminary — Luxury Retail</h3>
+            <p class="project-desc">Premium e-commerce experience for a luxury goods brand. Custom 3D product viewer, advanced filters, and a checkout flow that lifted conversions by 28%.</p>
+            <div class="project-stack">
+              <span>React</span><span>Three.js</span><span>Stripe</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-arrow">View Case Study →</a>
+              <a href="#" class="link-arrow link-arrow--dim">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card reveal-up" style="--delay:.4s" aria-label="Helios project">
+          <div class="project-image-wrap">
+            <div class="project-image" style="background: linear-gradient(135deg, #7c2d12 0%, #ea580c 60%, #fb923c 100%);" aria-hidden="true">
+              <div class="project-image-decor">
+                <div class="decor-circle c1"></div>
+                <div class="decor-circle c2"></div>
+              </div>
+            </div>
+            <div class="project-overlay" aria-hidden="true">
+              <a href="#" class="project-live-btn" tabindex="-1" aria-hidden="true">↗ Live Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-year">2022</span>
+              <span class="project-category">Climate Tech</span>
+            </div>
+            <h3 class="project-title">Helios — Solar Analytics</h3>
+            <p class="project-desc">IoT dashboard for residential solar monitoring. Real-time energy tracking, predictive maintenance alerts, and ROI forecasting for 15K+ households.</p>
+            <div class="project-stack">
+              <span>Vue.js</span><span>MQTT</span><span>InfluxDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="link-arrow">View Case Study →</a>
+              <a href="#" class="link-arrow link-arrow--dim">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE & EDUCATION SECTION
+  ============================================================ -->
+  <section id="experience" class="experience section section--alt" aria-label="Experience and Education">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">The Journey</div>
+        <h2 class="section-heading">Experience &amp; <em>Education</em></h2>
+      </div>
+
+      <div class="timeline-grid">
+
+        <!-- Experience column -->
+        <div class="timeline-col">
+          <h3 class="timeline-col-title reveal-up">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            Work Experience
+          </h3>
+
+          <div class="timeline">
+
+            <div class="timeline-item reveal-up" style="--delay:.1s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 – Present</span>
+                <h4>Senior Product Designer & Developer</h4>
+                <h5>Stripe · San Francisco, CA</h5>
+                <p>Leading design for Stripe's merchant dashboard. Overhauled the onboarding flow, reducing time-to-first-payment by 35%. Built the internal design system used across 20+ products.</p>
+                <div class="timeline-tags">
+                  <span>Design Systems</span><span>React</span><span>User Research</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up" style="--delay:.2s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2020 – 2022</span>
+                <h4>UI/UX Engineer</h4>
+                <h5>Figma · Remote</h5>
+                <p>Contributed to Figma's plugin ecosystem and design tooling. Shipped 8 major features including the auto-layout engine overhaul, impacting 4M+ designers worldwide.</p>
+                <div class="timeline-tags">
+                  <span>TypeScript</span><span>WebAssembly</span><span>Plugin API</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up" style="--delay:.3s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2018 – 2020</span>
+                <h4>Frontend Developer</h4>
+                <h5>Vercel · New York, NY</h5>
+                <p>Built and maintained the Vercel dashboard and documentation sites. Improved Lighthouse performance scores from 62 to 97 across flagship properties.</p>
+                <div class="timeline-tags">
+                  <span>Next.js</span><span>Node.js</span><span>Performance</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Education column -->
+        <div class="timeline-col">
+          <h3 class="timeline-col-title reveal-up" style="--delay:.1s">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2.21 2.686 4 6 4s6-1.79 6-4v-5"/></svg>
+            Education
+          </h3>
+
+          <div class="timeline">
+
+            <div class="timeline-item reveal-up" style="--delay:.15s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2014 – 2018</span>
+                <h4>B.Sc. Computer Science & Design</h4>
+                <h5>Massachusetts Institute of Technology</h5>
+                <p>Dual-degree program blending human-computer interaction, systems programming, and visual design. Graduated summa cum laude. Thesis on adaptive UI systems.</p>
+                <div class="timeline-tags">
+                  <span>HCI</span><span>Algorithms</span><span>Visual Design</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up" style="--delay:.25s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2019</span>
+                <h4>Google UX Design Certificate</h4>
+                <h5>Google / Coursera</h5>
+                <p>Advanced certification covering design sprints, usability testing, and inclusive design principles. Completed with distinction (98/100).</p>
+                <div class="timeline-tags">
+                  <span>UX Research</span><span>Prototyping</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal-up" style="--delay:.35s">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2021</span>
+                <h4>AWS Solutions Architect</h4>
+                <h5>Amazon Web Services</h5>
+                <p>Professional-level certification in cloud architecture, covering compute, storage, networking, and security best practices at scale.</p>
+                <div class="timeline-tags">
+                  <span>Cloud</span><span>DevOps</span><span>Security</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact" class="contact section" aria-label="Contact">
+    <div class="container">
+
+      <div class="contact-inner">
+
+        <div class="contact-left reveal-left">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-heading">Let's build something <em>great</em> together</h2>
+          <p>Whether you have a project in mind, want to discuss a collaboration, or just want to say hello — I'd love to hear from you.</p>
+
+          <div class="contact-info">
+            <a href="mailto:alex@example.com" class="contact-info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">alex@example.com</span>
+              </div>
+            </a>
+            <a href="tel:+15550001234" class="contact-info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.53 6.53l.61-.61a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Phone</span>
+                <span class="info-value">+1 (555) 000-1234</span>
+              </div>
+            </a>
+            <div class="contact-info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">San Francisco, CA · Remote OK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.017-8.048 6.404 1.73 1.35 3.92 2.166 6.298 2.166 1.42 0 2.77-.29 4.006-.82zm-9.98-2.81c.25-.428 3.26-5.466 8.59-7.063.14-.045.282-.085.424-.122-.27-.615-.56-1.23-.858-1.83-4.97 1.49-9.79 1.43-10.21 1.42-.002.083-.002.166-.002.25 0 2.675.97 5.127 2.568 7.016zm.41-9.36c.43.005 4.615.013 9.26-1.29C14.38 5.75 12.975 4.15 11.434 2.75A9.92 9.92 0 0 0 12 2c-3.013 0-5.73 1.338-7.6 3.46zm10.21-2.27c1.74 1.44 3.228 3.31 4.21 5.42 2.137-1.18 3.28-2.815 3.43-3.02C22.2 4.66 19.83 3.3 17.22 2.5c-.25.127-.488.26-.718.4l-.52.35z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-right reveal-right">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" autocomplete="email" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <span class="form-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+            </button>
+            <p class="form-success" id="formSuccess" role="alert" aria-live="assertive">
+              ✓ Message sent! I'll get back to you within 24 hours.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">AM</div>
+        <p class="footer-copy">© 2025 Alex Morgan. Designed &amp; built with care.</p>
+        <div class="footer-links">
+          <a href="#hero">Back to Top ↑</a>
+          <a href="#">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
